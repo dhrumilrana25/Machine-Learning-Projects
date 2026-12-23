@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="350" viewBox="0 0 1200 350" role="img"><title>Machine learning</title><defs>
+ <linearGradient id="top" x1=".12" y1="0" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".18" stop-color="#6edcff"/><stop offset=".67" stop-color="#1168ee"/><stop offset="1" stop-color="#00197f"/></linearGradient>
+ <linearGradient id="side"><stop stop-color="#00197f"/><stop offset=".07" stop-color="#1168ee"/><stop offset=".23" stop-color="#6edcff"/><stop offset=".48" stop-color="#1168ee"/><stop offset=".53" stop-color="#00197f"/><stop offset=".8" stop-color="#1168ee"/><stop offset=".97" stop-color="#00197f"/><stop offset="1" stop-color="#6edcff"/></linearGradient>
+ <linearGradient id="tall" x2="0" y2="1"><stop stop-color="#6edcff"/><stop offset=".36" stop-color="#1168ee"/><stop offset=".8" stop-color="#00197f"/><stop offset="1" stop-color="#1168ee"/></linearGradient>
+ <radialGradient id="ball" cx=".34" cy=".23" r=".8"><stop stop-color="white"/><stop offset=".12" stop-color="#6edcff"/><stop offset=".5" stop-color="#1168ee"/><stop offset=".86" stop-color="#00197f"/><stop offset="1" stop-color="#6edcff"/></radialGradient>
+ <radialGradient id="shadow"><stop stop-color="#00197f" stop-opacity=".29"/><stop offset="1" stop-color="#1168ee" stop-opacity="0"/></radialGradient>
+ <pattern id="dots" patternUnits="userSpaceOnUse" width="18" height="18"><circle cx="9" cy="9" r="1" fill="#0d4bb4" opacity=".15"/></pattern>
+ <style>@media(prefers-reduced-motion:no-preference){.sway{animation:float 6s ease-in-out infinite}.cross{animation:turn 32s linear infinite}@keyframes float{50%{transform:translateY(-7px)}}@keyframes turn{to{transform:rotate(360deg)}}}</style>
+ </defs><rect width="1200" height="350" fill="#e8f4ff"/><rect width="1200" height="350" fill="url(#dots)"/><g transform="translate(65 0)">
+ <g transform="translate(15 95)" stroke="#0d4bb4" stroke-width="3.5"><path d="M0-15V15" transform="rotate(0)"/><path d="M0-15V15" transform="rotate(30)"/><path d="M0-15V15" transform="rotate(60)"/><path d="M0-15V15" transform="rotate(90)"/><path d="M0-15V15" transform="rotate(120)"/><path d="M0-15V15" transform="rotate(150)"/></g>
+ <text x="46" y="102" font-family="monospace" font-weight="bold" font-size="21" letter-spacing="2" fill="#0d4bb4">APPLIED ML</text>
+ <text x="-5" y="209" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="83" letter-spacing="-5.478000000000001" fill="#0b1222">Machine learning<tspan dx="6" fill="#0d4bb4">.</tspan></text>
+ <text x="1" y="270" font-family="monospace" font-weight="500" font-size="20" letter-spacing="2" fill="#495875">DHRUMIL RANA</text></g><g transform="translate(970 175) scale(0.935)"><ellipse cy="142" rx="170" ry="20" fill="url(#shadow)"/>
+ <g class="cross" fill="none" stroke="#0d4bb4" opacity=".48"><circle r="158" stroke-dasharray="1 12" stroke-width="5"/><path d="M0-147v-19M0 147v19M147 0h19M-147 0h-19"/></g>
+ <g class="sway"><g transform="translate(0 -25)">
+ <path d="M-28 0v35l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v35" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(-31 -63.74)">
+ <path d="M-28 0v88.74l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v88.74" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(-62 -72.90)">
+ <path d="M-28 0v112.90l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v112.90" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(-93 -39.19)">
+ <path d="M-28 0v94.19l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v94.19" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(-124 27.09)">
+ <path d="M-28 0v42.91l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v42.91" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(31 -10)">
+ <path d="M-28 0v35l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v35" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(0 -42.66)">
+ <path d="M-28 0v82.66l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v82.66" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(-31 -49.10)">
+ <path d="M-28 0v104.10l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v104.10" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(-62 -17.50)">
+ <path d="M-28 0v87.50l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v87.50" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(-93 42.98)">
+ <path d="M-28 0v42.02l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v42.02" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(62 5)">
+ <path d="M-28 0v35l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v35" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(31 -10.82)">
+ <path d="M-28 0v65.82l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v65.82" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(0 -9.68)">
+ <path d="M-28 0v79.68l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v79.68" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(-31 16.05)">
+ <path d="M-28 0v68.95l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v68.95" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(-62 60.46)">
+ <path d="M-28 0v39.54l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v39.54" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(93 20)">
+ <path d="M-28 0v35l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v35" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(62 27.99)">
+ <path d="M-28 0v42.01l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v42.01" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(31 39.84)">
+ <path d="M-28 0v45.16l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v45.16" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(0 57.28)">
+ <path d="M-28 0v42.72l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v42.72" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(-31 78.97)">
+ <path d="M-28 0v36.03l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v36.03" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(124 35)">
+ <path d="M-28 0v35l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v35" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(93 68.39)">
+ <path d="M-28 0v16.61l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v16.61" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(62 91.65)">
+ <path d="M-28 0v8.35l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v8.35" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(31 100.25)">
+ <path d="M-28 0v14.75l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v14.75" stroke="#fff" opacity=".7"/>
+ </g><g transform="translate(0 97.71)">
+ <path d="M-28 0v32.29l28 13.72 28 -13.72V0" fill="url(#side)"/>
+ <path d="M-28 0L0 -13.72 28 0 0 13.72Z" stroke="#fff" stroke-opacity=".75" fill="url(#top)"/>
+ <path d="M0 13.72v32.29" stroke="#fff" opacity=".7"/>
+ </g></g></g></svg>
